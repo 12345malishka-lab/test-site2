@@ -1,0 +1,4 @@
+Проверка файлов:
+- HTML ссылается на assets/portrait-real.webp
+- HTML ссылается на assets/portrait-cartoon.webp
+- Поясняющие блоки удалены

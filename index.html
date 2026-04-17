@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Раиль Нотфуллин — арбитражный управляющий</title>
+  <meta name="description" content="Раиль Нотфуллин — арбитражный управляющий. Законное сопровождение процедуры банкротства физических лиц. Работа по всей России. WhatsApp и Telegram: +7 987 297-40-00." />
+  <meta property="og:title" content="Раиль Нотфуллин — арбитражный управляющий" />
+  <meta property="og:description" content="Законное сопровождение процедуры банкротства физических лиц. Работа по всей России." />
+  <meta property="og:image" content="assets/portrait-real.webp" />
+  <meta name="theme-color" content="#f6f1e8" />
+  <style>
+    :root {
+      --bg: #f6f1e8;
+      --paper: #fffdf9;
+      --card: #ffffff;
+      --line: #e8decd;
+      --text: #171717;
+      --muted: #645d53;
+      --gold: #c89a42;
+      --gold-dark: #9d7323;
+      --shadow: 0 20px 60px rgba(73, 52, 19, 0.08);
+      --radius: 30px;
+      --radius-sm: 20px;
+      --max: 1240px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      background: linear-gradient(180deg, #fbf8f2 0%, var(--bg) 100%);
+      color: var(--text);
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    .container { width: min(calc(100% - 32px), var(--max)); margin: 0 auto; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 252, 247, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(200, 154, 66, 0.14);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 82px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+    .brand-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #e9c879 0%, var(--gold) 100%);
+      color: #2d210f;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      box-shadow: 0 10px 20px rgba(200, 154, 66, 0.22);
+      flex: 0 0 auto;
+    }
+    .brand-name { font-size: 15px; font-weight: 700; }
+    .brand-sub { font-size: 12px; color: var(--muted); margin-top: 3px; }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    nav a:hover { color: var(--text); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 0 22px;
+      border-radius: 18px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, #e8c36f 0%, var(--gold) 100%);
+      color: #2d210f;
+      box-shadow: 0 10px 24px rgba(200, 154, 66, 0.25);
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,0.9);
+      border-color: var(--line);
+      color: var(--text);
+    }
+
+    section { padding: 76px 0; }
+
+    .hero {
+      padding-top: 38px;
+      padding-bottom: 56px;
+    }
+    .hero-shell {
+      background: radial-gradient(circle at top right, rgba(232, 195, 111, 0.16), transparent 32%), var(--paper);
+      border: 1px solid rgba(200, 154, 66, 0.12);
+      border-radius: 38px;
+      box-shadow: var(--shadow);
+      padding: 34px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(380px, 0.92fr);
+      gap: 34px;
+      align-items: stretch;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: #f8ecd0;
+      color: var(--gold-dark);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      border: 1px solid rgba(200, 154, 66, 0.22);
+    }
+    h1 {
+      margin: 18px 0 0;
+      font-size: clamp(38px, 5vw, 66px);
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+      max-width: 760px;
+    }
+    .lead {
+      margin: 22px 0 0;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.8;
+      max-width: 760px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+    .hero-facts {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .fact {
+      min-height: 78px;
+      border-radius: 22px;
+      background: #fff;
+      border: 1px solid var(--line);
+      padding: 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      box-shadow: 0 12px 30px rgba(96, 75, 34, 0.04);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .fact-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #e8c36f 0%, var(--gold) 100%);
+      margin-top: 6px;
+      flex: 0 0 auto;
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 100%;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      gap: 18px;
+    }
+    .hero-photo {
+      position: relative;
+      overflow: hidden;
+      border-radius: 34px;
+      background: #ece7df;
+      min-height: 620px;
+      border: 1px solid var(--line);
+    }
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .avatar-badge {
+      position: absolute;
+      right: 24px;
+      bottom: 24px;
+      width: 154px;
+      height: 154px;
+      border-radius: 50%;
+      padding: 8px;
+      background: linear-gradient(135deg, #f4deb1 0%, var(--gold) 100%);
+      box-shadow: 0 18px 34px rgba(138, 102, 42, 0.24);
+    }
+    .avatar-badge img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center center;
+      border: 5px solid #fff7ea;
+      background: #fff;
+    }
+    .profile-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 22px;
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      justify-content: space-between;
+      box-shadow: 0 12px 28px rgba(96, 75, 34, 0.04);
+    }
+    .profile-card h3 { margin: 0; font-size: 26px; }
+    .profile-card p { margin: 6px 0 0; color: var(--muted); }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .chip {
+      min-height: 38px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: #fbf6ea;
+      border: 1px solid var(--line);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .section-head {
+      max-width: 760px;
+      margin-bottom: 28px;
+    }
+    h2 {
+      margin: 14px 0 0;
+      font-size: clamp(32px, 4vw, 52px);
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+    }
+    .section-head p {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .trust-grid,
+    .services-grid,
+    .process-grid,
+    .contact-grid,
+    .faq-grid {
+      display: grid;
+      gap: 18px;
+    }
+    .trust-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .services-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .process-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .contact-grid { grid-template-columns: 1.05fr 0.95fr; align-items: start; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: 0 14px 34px rgba(96, 75, 34, 0.05);
+    }
+    .card h3 { margin: 16px 0 0; font-size: 26px; line-height: 1.15; }
+    .card p { margin: 14px 0 0; color: var(--muted); line-height: 1.8; font-size: 15px; }
+    .icon {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      background: #f8ecd0;
+      color: var(--gold-dark);
+      font-weight: 800;
+      border: 1px solid rgba(200, 154, 66, 0.2);
+    }
+    .list {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .list-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+    .check {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #f8ecd0;
+      color: var(--gold-dark);
+      font-weight: 800;
+      flex: 0 0 auto;
+      margin-top: 1px;
+    }
+    .step-num {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+    }
+
+    .faq-item {
+      border-radius: 24px;
+      border: 1px solid var(--line);
+      background: #fff;
+      overflow: hidden;
+      box-shadow: 0 12px 26px rgba(96, 75, 34, 0.04);
+    }
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      padding: 22px 24px;
+      font: inherit;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .faq-q span:first-child { font-size: 19px; font-weight: 700; line-height: 1.4; }
+    .faq-plus {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #f8ecd0;
+      color: var(--gold-dark);
+      font-size: 20px;
+      flex: 0 0 auto;
+    }
+    .faq-a {
+      display: none;
+      padding: 0 24px 22px;
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 15px;
+    }
+    .faq-item.active .faq-a { display: block; }
+
+    .cta {
+      background: linear-gradient(135deg, #fffaf1 0%, #f5ebd8 100%);
+      border: 1px solid rgba(200,154,66,0.16);
+      border-radius: 34px;
+      padding: 34px;
+      box-shadow: var(--shadow);
+    }
+    .cta p { color: var(--muted); font-size: 16px; line-height: 1.8; }
+    .form {
+      display: grid;
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .input, .textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255,255,255,0.88);
+      color: var(--text);
+      font: inherit;
+      padding: 16px 18px;
+      outline: none;
+    }
+    .input:focus, .textarea:focus { border-color: rgba(200,154,66,0.5); box-shadow: 0 0 0 4px rgba(200,154,66,0.08); }
+    .textarea { min-height: 132px; resize: vertical; }
+    .contact-box {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 34px;
+      padding: 30px;
+      box-shadow: 0 14px 34px rgba(96, 75, 34, 0.05);
+    }
+    .contact-list { display: grid; gap: 14px; margin-top: 18px; }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 18px;
+      border-radius: 22px;
+      border: 1px solid var(--line);
+      background: #fffdf8;
+    }
+    .contact-item strong { display: block; margin-top: 6px; font-size: 18px; }
+    .contact-item span { color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; }
+    .contact-item small { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; }
+    .note {
+      margin-top: 18px;
+      padding: 18px;
+      border-radius: 22px;
+      background: #fbf6ea;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      line-height: 1.75;
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 30px 0 44px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .footer-inner {
+      border-top: 1px solid rgba(200,154,66,0.12);
+      padding-top: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 1150px) {
+      .hero-grid,
+      .contact-grid,
+      .services-grid,
+      .process-grid,
+      .trust-grid { grid-template-columns: 1fr 1fr; }
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-photo { min-height: 520px; }
+    }
+    @media (max-width: 860px) {
+      nav { display: none; }
+      .topbar-inner { min-height: 72px; }
+      section { padding: 58px 0; }
+      .hero-shell { padding: 22px; border-radius: 28px; }
+      .profile-card { flex-direction: column; align-items: stretch; }
+      .services-grid,
+      .process-grid,
+      .trust-grid,
+      .contact-grid,
+      .hero-facts { grid-template-columns: 1fr; }
+      .avatar-badge { width: 118px; height: 118px; right: 16px; bottom: 16px; }
+      .hero-photo { min-height: 430px; }
+      h1 { font-size: clamp(32px, 12vw, 50px); }
+      h2 { font-size: clamp(28px, 9vw, 42px); }
+      .fact { min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <div class="brand-badge">РН</div>
+        <div>
+          <div class="brand-name">Раиль Нотфуллин</div>
+          <div class="brand-sub">Арбитражный управляющий</div>
+        </div>
+      </a>
+      <nav>
+        <a href="#about">О специалисте</a>
+        <a href="#services">Услуги</a>
+        <a href="#process">Этапы</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn btn-primary" href="https://wa.me/79872974000">Консультация</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-shell">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">арбитражный управляющий</div>
+            <h1>Законное сопровождение процедуры банкротства физических лиц.</h1>
+            <p class="lead">Помогаю спокойно разобраться с долговой ситуацией, оценить перспективы и пройти процедуру без лишнего давления и непонятных формулировок. Работаю по всей России.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://wa.me/79872974000">Написать в WhatsApp</a>
+              <a class="btn btn-secondary" href="tel:+79872974000">Позвонить</a>
+            </div>
+            <div class="hero-facts">
+              <div class="fact"><div class="fact-dot"></div><div>Опыт более 10 лет</div></div>
+              <div class="fact"><div class="fact-dot"></div><div>Списано долгов на 600+ млн ₽</div></div>
+              <div class="fact"><div class="fact-dot"></div><div>Работа по всей России</div></div>
+              <div class="fact"><div class="fact-dot"></div><div>WhatsApp и Telegram: +7 987 297-40-00</div></div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-photo">
+              <img src="assets/portrait-real.webp" alt="Раиль Нотфуллин" />
+              <div class="avatar-badge">
+                <img src="assets/portrait-cartoon.webp" alt="Мультяшный аватар" />
+              </div>
+            </div>
+            <div class="profile-card">
+              <div>
+                <h3>Раиль Нотфуллин</h3>
+                <p>Арбитражный управляющий</p>
+                <div class="chips">
+                  <div class="chip">Рег. номер 7448</div>
+                  <div class="chip">СРО АУ Северо-Запада</div>
+                  <div class="chip">По всей России</div>
+                </div>
+              </div>
+              <a class="btn btn-secondary" href="#contacts">Контакты</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">о специалисте</div>
+          <h2>Честный и понятный подход к процедуре банкротства</h2>
+          <p>На сайте открыто размещены ключевые сведения и контакты, чтобы вы сразу понимали, с кем работаете. На консультации можно спокойно оценить ситуацию, риски и порядок дальнейших действий.</p>
+        </div>
+        <div class="trust-grid">
+          <div class="card">
+            <div class="icon">01</div>
+            <h3>Проверяемый статус</h3>
+            <p>ФИО, регистрационный номер, СРО и контакты вынесены в открытый доступ на сайте.</p>
+          </div>
+          <div class="card">
+            <div class="icon">02</div>
+            <h3>Честная оценка</h3>
+            <p>Каждая ситуация сначала анализируется. Без обещаний невозможного и без давления на решение.</p>
+          </div>
+          <div class="card">
+            <div class="icon">03</div>
+            <h3>Быстрая связь</h3>
+            <p>Можно сразу написать в WhatsApp, позвонить или связаться через Telegram по номеру телефона.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">услуги</div>
+          <h2>С какими вопросами можно обратиться</h2>
+          <p>Помощь выстроена вокруг реальных проблем: долги, микрозаймы, приставы, сложная финансовая ситуация и выбор правильной процедуры.</p>
+        </div>
+        <div class="services-grid">
+          <div class="card"><div class="icon">01</div><h3>Банкротство физических лиц</h3><p>Сопровождение процедуры с понятной логикой действий и объяснением каждого этапа.</p></div>
+          <div class="card"><div class="icon">02</div><h3>Предварительный анализ</h3><p>Проверка перспектив, рисков, имущества, сделок и общей картины до старта процедуры.</p></div>
+          <div class="card"><div class="icon">03</div><h3>Вариант через МФЦ</h3><p>Разбор, подходит ли внесудебная процедура или нужен судебный порядок.</p></div>
+          <div class="card"><div class="icon">04</div><h3>Долги, приставы, микрозаймы</h3><p>Помощь в ситуации, когда долговая нагрузка уже вышла из-под контроля и нужен понятный путь.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">этапы</div>
+          <h2>Как проходит работа</h2>
+          <p>Каждый шаг объясняется заранее, чтобы вы понимали, что происходит сейчас и что будет дальше.</p>
+        </div>
+        <div class="process-grid">
+          <div class="card"><div class="step-num">01</div><h3>Первичный разбор</h3><p>Смотрим долги, доход, имущество, приставов, сделки и общую ситуацию.</p></div>
+          <div class="card"><div class="step-num">02</div><h3>Проверка перспектив</h3><p>Честно определяем, подходит ли процедура и какие есть реальные риски.</p></div>
+          <div class="card"><div class="step-num">03</div><h3>Подготовка</h3><p>Определяем порядок действий и собираем всё необходимое для движения дальше.</p></div>
+          <div class="card"><div class="step-num">04</div><h3>Сопровождение</h3><p>Процедура проходит по понятному плану, без лишней суеты и с постоянной связью.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">faq</div>
+          <h2>Частые вопросы</h2>
+          <p>Короткие ответы на вопросы, которые чаще всего возникают до первого обращения.</p>
+        </div>
+        <div class="faq-grid">
+          <div class="faq-item active">
+            <button class="faq-q" type="button"><span>Подходит ли мне банкротство физического лица?</span><span class="faq-plus">+</span></button>
+            <div class="faq-a">Это зависит от суммы долгов, дохода, имущества, прошлых сделок и общей ситуации. На консультации можно быстро понять перспективы и возможные риски.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button"><span>Все ли долги можно списать?</span><span class="faq-plus">+</span></button>
+            <div class="faq-a">Нет. Каждая ситуация разбирается отдельно. Поэтому сначала проводится анализ, а потом принимается решение о дальнейших шагах.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button"><span>Можно ли пройти процедуру дистанционно?</span><span class="faq-plus">+</span></button>
+            <div class="faq-a">Во многих случаях значительную часть взаимодействия можно организовать удалённо. Конкретный формат зависит от вашей ситуации и документов.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button"><span>Подходит ли мне вариант через МФЦ?</span><span class="faq-plus">+</span></button>
+            <div class="faq-a">Иногда подходит, иногда нет. Сначала нужно проверить, соответствуете ли вы условиям закона, и только потом выбирать путь.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts">
+      <div class="container contact-grid">
+        <div class="cta">
+          <div class="eyebrow">консультация</div>
+          <h2>Получите первичную консультацию</h2>
+          <p>Оставьте имя, телефон и короткое описание ситуации. После отправки откроется WhatsApp с готовым сообщением — так удобнее начать диалог сразу.</p>
+          <form class="form" id="leadForm">
+            <input class="input" name="name" placeholder="Ваше имя" />
+            <input class="input" name="phone" placeholder="Телефон" />
+            <textarea class="textarea" name="details" placeholder="Кратко опишите ситуацию"></textarea>
+            <button class="btn btn-primary" type="submit">Отправить в WhatsApp</button>
+          </form>
+        </div>
+
+        <div class="contact-box">
+          <div class="eyebrow">контакты</div>
+          <h2>Контакты и сведения</h2>
+          <p style="color:var(--muted);line-height:1.8;">Для быстрой связи используйте WhatsApp, телефон или Telegram по номеру телефона.</p>
+
+          <div class="contact-list">
+            <a class="contact-item" href="tel:+79872974000">
+              <div class="icon">☎</div>
+              <div><span>Телефон</span><strong>+7 987 297-40-00</strong><small>Позвонить</small></div>
+            </a>
+            <a class="contact-item" href="https://wa.me/79872974000">
+              <div class="icon">WA</div>
+              <div><span>WhatsApp</span><strong>+7 987 297-40-00</strong><small>Написать напрямую</small></div>
+            </a>
+            <div class="contact-item">
+              <div class="icon">TG</div>
+              <div><span>Telegram</span><strong>+7 987 297-40-00</strong><small>Можно найти по номеру телефона</small></div>
+            </div>
+            <a class="contact-item" href="mailto:008au@mail.ru">
+              <div class="icon">@</div>
+              <div><span>E-mail</span><strong>008au@mail.ru</strong><small>Для писем и документов</small></div>
+            </a>
+          </div>
+
+          <div class="note">
+            Раиль Нотфуллин — арбитражный управляющий. Регистрационный номер: 7448. СРО АУ Северо-Запада. Работа по всей России.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© Раиль Нотфуллин, арбитражный управляющий</div>
+      <div>WhatsApp / Telegram: +7 987 297-40-00</div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.faq-item').forEach((item) => {
+      const button = item.querySelector('.faq-q');
+      button.addEventListener('click', () => {
+        const isOpen = item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach((other) => other.classList.remove('active'));
+        if (!isOpen) item.classList.add('active');
+      });
+    });
+
+    document.getElementById('leadForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const form = new FormData(this);
+      const name = (form.get('name') || '').toString().trim();
+      const phone = (form.get('phone') || '').toString().trim();
+      const details = (form.get('details') || '').toString().trim();
+      const text = `Здравствуйте. Хочу консультацию по банкротству.\nИмя: ${name}\nТелефон: ${phone}\nСитуация: ${details}`;
+      window.open('https://wa.me/79872974000?text=' + encodeURIComponent(text), '_blank');
+    });
+  </script>
+</body>
+</html>
